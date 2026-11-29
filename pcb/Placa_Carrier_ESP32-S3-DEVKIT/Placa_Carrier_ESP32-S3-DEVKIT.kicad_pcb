@@ -5314,7 +5314,7 @@
 				)
 			)
 		)
-		(property "Fabricante" "onsemi"
+		(property "Fabricante" "MDD (Microdiode Semiconductor)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7053,7 +7053,7 @@
 				)
 			)
 		)
-		(property "Fabricante" "onsemi"
+		(property "Fabricante" "MDD (Microdiode Semiconductor)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8929,7 +8929,7 @@
 				)
 			)
 		)
-		(property "Fabricante" "onsemi"
+		(property "Fabricante" "MDD (Microdiode Semiconductor)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12532,7 +12532,7 @@
 				)
 			)
 		)
-		(property "Fabricante" "onsemi"
+		(property "Fabricante" "MDD (Microdiode Semiconductor)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
