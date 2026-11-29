@@ -17881,7 +17881,7 @@
 			(type default)
 		)
 		(fill no)
-		(layer "Margin")
+		(layer "Dwgs.User")
 		(uuid "aabea239-bf26-4104-86c4-f1483ac3830b")
 	)
 	(gr_text "3V3"
@@ -19195,7 +19195,7 @@
 			)
 		)
 	)
-	(gr_text "NOTAS DE FABRICACIÓN\nFabricante de referencia: JLCPCB (reglas para 2 capas)\nMaterial: FR-4, espesor 1,6 mm, cobre 1 oz (35 µm) en ambas caras\nTerminación superficial: HASL sin plomo\nMáscara antisoldante: verde, ambas caras. Serigrafía: blanca, solo cara superior\nComponentes: solo cara superior (SMD + THT)\nGrillas: 0,5 / 0,25 / 0,2 mm\nPista mínima: 0,2 mm. Separación mínima (default): 0,2 mm\nVía mínima: 0,6 / 0,3 mm. Borde a cobre: 0,5 mm\nZona 220 V: separación mínima 3 mm (pistas de 1,5 mm)\nDimensiones: 152,4 x 50,6 mm\nRecorte de 14 × 25 mm bajo la antena del ESP32-S3 (sin FR-4 ni cobre)"
+	(gr_text "NOTAS DE FABRICACIÓN\nFabricante de referencia: JLCPCB (reglas para 2 capas)\nMaterial: FR-4, espesor 1,6 mm, cobre 1 oz (35 µm) en ambas caras\nTerminación superficial: HASL sin plomo\nMáscara antisoldante: verde, ambas caras. Serigrafía: blanca, solo cara superior\nComponentes: solo cara superior (SMD + THT)\nGrillas: 0,5 / 0,25 / 0,2 mm\nPista mínima: 0,2 mm. Separación mínima (default): 0,2 mm\nVía mínima: 0,6 / 0,3 mm. Borde a cobre: 0,5 mm (margen dibujado en User.Drawings)\nZona 220 V: separación mínima 3 mm (pistas de 1,5 mm)\nDimensiones: 152,4 x 50,6 mm\nRecorte de 14 × 25 mm bajo la antena del ESP32-S3 (sin FR-4 ni cobre)"
 		(at 99.8 128.8 0)
 		(layer "Cmts.User")
 		(uuid "91e4f71d-59b4-4850-9821-0d539200d33c")

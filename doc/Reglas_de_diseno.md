@@ -43,7 +43,9 @@ Dónde están en KiCad:
 | Expansión de máscara | 0,05 mm | 0,05 mm | Igual al valor del fabricante |
 | Puente mínimo de máscara | 0,2 mm | 0,2 mm (máscara verde) | Igual al mínimo |
 
-El margen de 0,5 mm al borde también está dibujado en la capa **Margin**.
+El margen de 0,5 mm al borde también está dibujado, como referencia visual, en la capa
+**User.Drawings**. No se usa la capa *Margin* porque KiCad la trata como un borde más
+de la placa: el DRC exigiría otros 0,5 mm de cobre a esa línea (1 mm en total al borde real).
 
 ## 3. Clases de red
 
