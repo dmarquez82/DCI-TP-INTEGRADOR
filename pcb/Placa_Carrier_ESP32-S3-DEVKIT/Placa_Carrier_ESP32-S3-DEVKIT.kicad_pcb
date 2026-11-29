@@ -138,7 +138,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bornera a tornillo 3 polos, paso 5,08 mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -146,6 +146,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Phoenix Contact"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ff6071f-1262-47ea-9966-1e18649e1085")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "1715734"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "675df5d4-713b-4b77-a198-6aed0c4cde56")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -717,7 +741,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -725,6 +749,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07c5b081-a32a-4208-8fa0-15b87558e0a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fc3a3b4-bacf-47a8-bee1-0b814caee154")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -921,7 +969,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Pulsador táctil 6 x 6 mm THT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -929,6 +977,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3033dd63-cd93-412f-aae8-b539ec05a9be")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "134fe9ee-80d2-4d52-bf5f-3b2630f034c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1369,7 +1441,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bornera a tornillo 2 polos, paso 5,08 mm"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1377,6 +1449,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Phoenix Contact"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56ce2d94-a207-4973-b59b-3fc38eb3689d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "1715721"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfbf2668-2ccb-4a61-894a-60f8e6d2a1ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1855,7 +1951,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LED SMD 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1863,6 +1959,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cfab236-5a0c-4939-a89a-7934286c1bd9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de298944-00da-460b-9bbe-84b1256277be")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2094,7 +2214,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Regulador lineal LDO ajustable 1 A, SOT-223"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2102,6 +2222,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Advanced Monolithic Systems"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "79a41048-c11f-4cce-913a-216eb61839d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "AMS1117-ADJ"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6ac64a9-5ab8-4042-9702-220020c472fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2362,7 +2506,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Tira de pines 1x2 con jumper (terminación CAN)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2370,6 +2514,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb825d30-eca3-44a9-924f-2ec9c29ece79")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0479e2d1-c330-47f7-99fd-480453ef8fd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2786,7 +2954,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Zócalo hembra 1x22, paso 2,54 mm"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2794,6 +2962,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7b41de4-e99e-4fac-8ee2-63499c7ef1c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8639b895-a7fb-46c8-bb72-3c8fdd41a34f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3266,7 +3458,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3274,6 +3466,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de3adeab-6202-4981-b58c-9c806a2bd0fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cd4fe42-2138-44b1-bf85-e6274f212579")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3674,7 +3890,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Diodo de señal 100 V / 150 mA, SOD-123"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3682,6 +3898,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Diodes Incorporated"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5813e69-b17b-4e22-88d1-f7e182da6391")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "1N4148W-7-F"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2dcf3c03-fda0-457a-9cbc-263d3706d73e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3986,7 +4226,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3994,6 +4234,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d58d73e4-c77f-4220-ac54-47b0e617115a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3ea04b4-4523-4d76-b22c-b9819460464a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4174,7 +4438,7 @@
 			(uuid "692dd7d0-736a-4e5f-bcdb-3aba4e3736dd")
 			(effects
 				(font
-					(size 0.9 0.9)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4191,11 +4455,35 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Punto de prueba THT (aro)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5d68795e-59c7-4f82-b883-0c40d38d9089")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd4fc34b-10ea-47dc-b36c-0b4fbf1105b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30d50d09-b4ef-4fbc-b7ef-71083ba11cf6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4295,7 +4583,7 @@
 			(uuid "d90f5361-873d-45ec-a4eb-e0134f652378")
 			(effects
 				(font
-					(size 0.9 0.9)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4312,11 +4600,35 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Punto de prueba THT (aro)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dd884bf7-1621-48f0-9940-4bba1a4b3008")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bd8e558-e296-48bd-bde1-9d7e3537b73f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "954ebd0d-b153-4264-b86a-f6ff1be34f79")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4546,6 +4858,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d7ec30d9-01de-4159-9a29-ede63172f3e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricante" "Aosong"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c37e3882-49b5-40a5-9e1d-340e9c61b228")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "DHT11"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c922228d-0983-4a08-a579-6d24d58ddc4a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4806,7 +5142,7 @@
 			(uuid "8d702dc1-3442-417c-ba27-d07b3581fdea")
 			(effects
 				(font
-					(size 0.9 0.9)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4823,11 +5159,35 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Punto de prueba THT (aro)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "589d6783-f67a-4800-b1f7-d270bebda3c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39869e40-27e0-4509-89d5-a408c0fcee1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e947035-887f-48f6-bf69-020f80ba4f6b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4943,7 +5303,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Diodo Schottky 40 V / 3 A, SMA"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4951,6 +5311,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "onsemi"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "131c2c76-c8e1-4561-b080-e7ede9f0c8c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6b495ea-a5aa-4b3b-a162-9ae157eb4760")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5325,7 +5709,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor cerámico X7R 0805, 50 V"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5333,6 +5717,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "682ef286-d28c-4f59-8a6b-76e7abbebbb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad6cab85-ce6f-4d02-9b5f-272982d617b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5529,7 +5937,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5537,6 +5945,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1589830-416c-4805-b430-a97d4fc46a69")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a570cb6b-5b0f-483f-994d-0ec58bf38559")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5733,7 +6165,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Zócalo hembra 1x22, paso 2,54 mm"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -5741,6 +6173,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a2b935e-339a-4bae-9501-f432ee1fa4f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64d01bd8-3254-4ff5-a668-e5a175413625")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6213,7 +6669,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor cerámico X7R 0805, 50 V"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6221,6 +6677,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf2500fa-025c-40b0-a814-b51f3e0a8d08")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a61c543e-7278-44f7-b887-a1c1d432034c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6401,7 +6881,7 @@
 			(uuid "6917e2b1-776a-4bef-91a1-f1aa7346fc2e")
 			(effects
 				(font
-					(size 0.9 0.9)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6418,11 +6898,35 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Punto de prueba THT (aro)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6c3caf8a-ab7d-48a7-b54f-0d739cc9c8c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d697f394-e46e-4a00-9efe-e823a7fff79a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03e4854c-712d-49a0-aed5-294b28192515")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6538,7 +7042,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Diodo Schottky 40 V / 3 A, SMA"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6546,6 +7050,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "onsemi"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce10db53-321e-47da-a3df-735c51de6b30")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b62520b-4a64-4da1-9fe7-ec62a80f9422")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6814,7 +7342,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Relé SPDT bobina 5 V, contactos 10 A / 250 VAC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6822,6 +7350,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Songle"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3407d063-7bfb-4c84-96ce-551dcd455eee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SRD-05VDC-SL-C"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff80c35e-2e7a-4154-a43d-5622b987d749")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7245,7 +7797,7 @@
 			(uuid "f97b3422-5ba0-49dd-8ce1-af74faca2c19")
 			(effects
 				(font
-					(size 0.9 0.9)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7262,11 +7814,35 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Punto de prueba THT (aro)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d53b2e7c-cd16-4b8d-9692-6229d375743a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d19e6c3b-5906-445e-8f9e-66b61fc368d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc48f6ba-cd69-4dcf-a52e-cd4b9188fd38")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7382,7 +7958,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Zócalo hembra 1x22, paso 2,54 mm"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -7390,6 +7966,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bc7efd1-844d-46d2-a29a-3e422f0e5872")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f9a607a-5c73-4b9e-a325-592d7911b8c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7862,7 +8462,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7870,6 +8470,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47e3aa8d-b068-4889-9dde-fa8462d4d7d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5a53573-5666-49bc-a3fc-6357c47273f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8066,7 +8690,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8074,6 +8698,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0dcdaa4f-0d48-45b3-a448-c1bad4b2eab6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ca43860-1782-423a-a045-0b44eb0420ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8270,7 +8918,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Diodo Schottky 40 V / 3 A, SMA"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8278,6 +8926,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "onsemi"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2bbcc9db-6f6d-44a4-8dcf-d8b590455aad")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45736860-cb1a-4cfc-a046-ec4e2621b6b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8546,7 +9218,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LED SMD 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8554,6 +9226,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b272a82-9b91-45f4-bfc3-94fc3a146ab6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2badebb-ac56-4266-9238-346154d23e3d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8785,7 +9481,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor cerámico X5R 1206, 25 V"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8793,6 +9489,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30e117b1-6cf8-40a5-b170-eed531dd59e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "765e9721-5a18-4399-992b-55d77040e94f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8989,7 +9709,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8997,6 +9717,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ad71e85-9758-4d8a-aab1-ecc007f846c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42caf13f-a36a-4854-8b78-9be9a765f5f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9193,7 +9937,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor electrolítico SMD 6,3 x 7,7 mm, 25 V"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9201,6 +9945,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff4dcf9e-d1e6-4553-9ba8-b991707dacb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7be2aa40-00db-4255-b95d-d71636f2d17f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9628,7 +10396,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9636,6 +10404,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10ac3b49-4133-4d7f-810a-2713bd87b06b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73c8fdaf-c9e7-47e6-95bf-487b62af3045")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9832,7 +10624,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9840,6 +10632,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6900f3c9-cb80-4fcb-b411-229d7d3490d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cf05bf6-aae6-4ff2-9ec9-fc5c4ce33208")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10036,7 +10852,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor cerámico X7R 0805, 50 V"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10044,6 +10860,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f7eead0-6ab6-4c0a-a53e-0369f31a914e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34d0d795-5570-4ac0-90b1-c60399f23e42")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10240,7 +11080,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Zócalo hembra 1x22, paso 2,54 mm"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -10248,6 +11088,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1302ab29-9183-4d8b-b925-1177ab1a8093")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a025c0f-5070-4b4d-9df4-3f76740e43c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10826,7 +11690,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10834,6 +11698,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ba2c10c-a3f9-4a25-92ae-6bd45ab35cd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67f7892e-9f00-4a02-a97b-fe8598ead1e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11030,7 +11918,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bornera a tornillo 3 polos, paso 5,08 mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11038,6 +11926,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Phoenix Contact"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eacb752c-9890-4d3c-8134-0018377af8bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "1715734"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d5dc9a3-4a2e-498b-a71d-03e6e7a84c0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11609,7 +12521,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Diodo Schottky 40 V / 3 A, SMA"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11617,6 +12529,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "onsemi"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bca2296-1f29-4859-9533-eda9a84f7d65")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5a452a2-2e0e-413b-a30c-9d2e83705f73")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11886,7 +12822,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Transceptor CAN de alta velocidad con pin VIO, SOIC-8"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11894,6 +12830,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Microchip"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d058deee-2223-4c42-bdb9-7763f798e3fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MCP2562-E/SN"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c0a98f3-8668-4501-bb6d-5f2a893dd8b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12194,7 +13154,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12202,6 +13162,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea6dcb39-9677-4715-a0fe-c483b3e056a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5abb8dc2-869e-42f7-81dc-10aeed84a4e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12480,7 +13464,7 @@
 			(uuid "e4165fb4-91c7-48db-afc6-4f7f3bbe7cf3")
 			(effects
 				(font
-					(size 0.9 0.9)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -12497,11 +13481,35 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Punto de prueba THT (aro)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "18699c57-2be3-419b-9d46-ebb85478126c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef93e7c2-64ea-49b7-b4ba-0e7b7403a9de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d6f1e4d-7417-4332-a3e6-f8baafe2f447")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12617,7 +13625,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor cerámico X7R 0805, 50 V"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12625,6 +13633,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0269b6c-46e3-446e-b93f-d1e50b9aa4f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "834afc3b-87cc-4f17-9289-83c07efa80b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12821,7 +13853,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Pulsador táctil 6 x 6 mm THT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12829,6 +13861,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4236ddb6-ca97-4eb0-8440-0af99fbd6d62")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5730191-a0a6-4c08-88b6-9d294c974de9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13171,7 +14227,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bornera a tornillo 3 polos, paso 5,08 mm"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13179,6 +14235,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Phoenix Contact"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb5fde7f-aa05-4e3f-9c39-29a38a9ae7c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "1715734"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bee0665-6123-420f-843c-5d501792f27a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13750,7 +14830,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Transistor NPN 45 V / 500 mA, SOT-23"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13758,6 +14838,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "onsemi"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76d9474f-4d7c-4355-8c0c-03a23fe86542")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "BC817-40LT1G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edc60c11-1be9-4cf9-a75d-f8b04311ce42")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14034,7 +15138,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14042,6 +15146,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e312a01-63e5-41f4-b9a7-f73730713ffc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8da1912d-1402-497b-8e20-6da16da7983f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14238,7 +15366,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistencia SMD 1206, 1 %, 1/4 W"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14246,6 +15374,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cab09304-2c9c-439c-8f77-3b4622a8a918")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ddca999-dac7-4bf6-aeac-3e4fdd600547")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14442,7 +15594,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor de tantalio SMD caja B (3528-21), 10 V"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14450,6 +15602,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "KEMET"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2dea167-f3c2-4b5b-af2f-e80c89273de0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "T491B226K010AT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7308699-2db9-473a-a425-be1f7c2f90bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16418,7 +17594,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "LED SMD 1206"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16426,6 +17602,30 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Genérico"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19526555-35bf-473f-9f27-beaca6180e5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e185a09f-f8a8-4ac5-801e-d34593c4269d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17751,7 +18951,7 @@
 			)
 		)
 	)
-	(gr_text "Rev A"
+	(gr_text "Rev A - 11/2026"
 		(at 149.6 89.4 0)
 		(layer "F.SilkS")
 		(uuid "78c36117-f31b-486c-ae46-ad099f551205")
@@ -27216,4 +28416,15 @@
 		)
 	)
 	(embedded_fonts no)
+	(gr_text "Diseñado en Argentina"
+		(at 149.6 91.2 0)
+		(layer "F.SilkS")
+		(uuid "e02c31d0-b634-4705-9b71-d29d9dfe5f96")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.15)
+			)
+		)
+	)
 )

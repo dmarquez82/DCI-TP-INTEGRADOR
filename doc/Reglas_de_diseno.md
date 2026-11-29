@@ -1,0 +1,96 @@
+# Reglas de diseño del PCB
+
+Placa Carrier para ESP32-S3 DevKit — Rev A (11/2026)
+
+Este documento resume las reglas configuradas en KiCad y de dónde sale cada valor.
+El criterio general fue tomar como piso las **capacidades estándar de JLCPCB para 2 capas
+con cobre de 1 oz**, y usar valores más holgados siempre que la placa lo permite,
+pensando en el armado manual de los prototipos.
+
+Dónde están en KiCad:
+
+- **Archivo → Configuración de la placa → Restricciones**: mínimos globales.
+- **Archivo → Configuración de la placa → Clases de red**: Default, Potencia y HV_220V.
+- **Archivo → Configuración de la placa → Pistas y vías predefinidas**.
+- **Archivo → Configuración de la placa → Reglas personalizadas**: archivo
+  `Placa_Carrier_ESP32-S3-DEVKIT.kicad_dru` (220 V y serigrafía).
+
+## 1. Fabricación de referencia
+
+| Parámetro | Valor |
+|---|---|
+| Fabricante | JLCPCB |
+| Capas | 2 (F.Cu y B.Cu) |
+| Material | FR-4, 1,6 mm |
+| Cobre | 1 oz (35 µm) en ambas caras |
+| Terminación superficial | HASL sin plomo |
+| Máscara | Verde, ambas caras |
+| Serigrafía | Blanca, solo cara superior |
+| Componentes | Solo cara superior (SMD + THT) |
+
+## 2. Restricciones globales
+
+| Regla | Valor configurado | Mínimo de JLCPCB (2 capas, 1 oz) | Criterio |
+|---|---|---|---|
+| Ancho mínimo de pista | 0,2 mm | 0,127 mm (5 mil) | Margen sobre el mínimo; facilita el retrabajo |
+| Separación mínima (clearance) | 0,2 mm | 0,127 mm (5 mil) | Ídem |
+| Diámetro mínimo de vía | 0,5 mm | 0,5 mm | Igual al mínimo; las vías usadas son de 0,6 mm o más |
+| Agujero mínimo (vía / PTH) | 0,3 mm | 0,3 mm | Igual al mínimo |
+| Anillo anular mínimo | 0,13 mm | 0,13 mm | Igual al mínimo; las vías de 0,6/0,3 tienen 0,15 mm |
+| Agujero a agujero | 0,5 mm | 0,5 mm (redes distintas) | Igual al mínimo |
+| Cobre a agujero | 0,25 mm | 0,254 mm (vía a pista) | Prácticamente igual |
+| Cobre al borde de la placa | 0,5 mm | 0,2 mm | IPC-2222B 10.1.1: 0,4 mm + separación por tensión; se toma 0,5 mm |
+| Expansión de máscara | 0,05 mm | 0,05 mm | Igual al valor del fabricante |
+| Puente mínimo de máscara | 0,2 mm | 0,2 mm (máscara verde) | Igual al mínimo |
+
+El margen de 0,5 mm al borde también está dibujado en la capa **Margin**.
+
+## 3. Clases de red
+
+| Clase | Redes | Pista | Separación | Vía |
+|---|---|---|---|---|
+| Default | Señales | 0,2 mm | 0,2 mm | 0,6 / 0,3 mm |
+| Potencia | `+12V_IN`, `VIN`, `+5V`, `+5V_REG` | 0,8 mm | 0,2 mm | 0,8 / 0,4 mm |
+| HV_220V | `/REL_*` (COM, NA, NC del relé) | 1,5 mm | 3 mm | 0,8 / 0,4 mm |
+
+Pistas predefinidas: 0,2 / 0,25 / 0,4 / 0,5 / 0,8 / 1,5 mm.
+Vías predefinidas: 0,6/0,3 mm (default), 0,8/0,3 mm y 0,8/0,4 mm.
+
+## 4. Reglas personalizadas (`.kicad_dru`)
+
+| Regla | Valor | Fundamento |
+|---|---|---|
+| HV_220V contra cualquier otra red | 3 mm (clase de red) | Separación mínima en aire que declara la bornera Phoenix MKDS 1,5/3-5,08 para su tensión nominal |
+| Entre contactos del relé (COM, NA, NC) | 2,4 mm | Aislamiento funcional dentro del mismo circuito de 220 V; lo limita la propia bornera (pads de 2,6 mm con paso de 5,08 mm) |
+| Alto mínimo de texto en serigrafía | 1,0 mm | Mínimo de JLCPCB para que el texto sea legible |
+| Grosor mínimo de texto en serigrafía | 0,15 mm | Mínimo de JLCPCB (6 mil) |
+
+La separación real medida en la zona de 220 V es de 3,95 mm como mínimo.
+Además, el área **Zona_220V** impide el relleno de cobre alrededor del relé y de J3,
+y hay ranuras fresadas junto al pin COM.
+
+El área **Antena_DevKit** prohíbe cobre, vías y componentes debajo de la antena del
+ESP32-S3, y en esa zona hay un recorte de 14 × 25 mm sin FR-4.
+
+## 5. Cálculo de ancho de pista (IPC-2221, capa externa)
+
+I = 0,048 · ΔT^0,44 · A^0,725, con A = ancho × espesor en mil² (1 oz = 1,378 mil).
+
+| Ancho | I máx. (ΔT = 10 °C) | I máx. (ΔT = 20 °C) | Uso en la placa | Corriente esperada |
+|---|---|---|---|---|
+| 0,2 mm | 0,74 A | 1,01 A | Señales | < 50 mA |
+| 0,5 mm | 1,45 A | 1,96 A | 3,3 V | < 0,5 A |
+| 0,8 mm | 2,03 A | 2,76 A | 12 V y 5 V | < 0,6 A |
+| 1,5 mm | 3,21 A | 4,35 A | 220 V del relé | Carga limitada a 3 A |
+
+El relé y la bornera admiten 10 A, pero las pistas de 1,5 mm limitan la carga
+a unos **3 A** (ΔT = 10 °C). Para más corriente habría que ensancharlas o usar cobre de 2 oz.
+
+No hay líneas de impedancia controlada: CAN trabaja a 1 Mbit/s o menos con pistas
+cortas, y CANH/CANL se rutearon como par diferencial.
+
+## Fuentes
+
+- JLCPCB — PCB Capabilities: https://jlcpcb.com/capabilities/pcb-capabilities
+- Phoenix Contact MKDS 1,5/2-5,08 (1715721) y MKDS 1,5/3-5,08 (1715734): https://www.phoenixcontact.com/us/products/1715721
+- IPC-2221 (cálculo de ancho de pista) e IPC-2222B 10.1.1 (distancia al borde), según la planilla de revisión de la asignatura.

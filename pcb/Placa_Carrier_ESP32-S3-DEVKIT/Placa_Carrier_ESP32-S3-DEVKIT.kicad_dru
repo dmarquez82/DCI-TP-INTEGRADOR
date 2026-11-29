@@ -1,0 +1,23 @@
+(version 1)
+# Reglas personalizadas de la Placa Carrier ESP32-S3 DevKit.
+# Fabricante de referencia: JLCPCB, 2 capas, FR-4 1,6 mm, cobre 1 oz.
+# Las reglas generales (pista, vía, agujeros, borde) están en
+# Archivo -> Configuración de la placa -> Restricciones.
+
+# --- 220 V del relé ------------------------------------------------------
+# La clase HV_220V pide 3 mm a cualquier otra red (separación mínima en aire
+# de la bornera MKDS 1,5 para 250 V). Entre los propios contactos del relé
+# (COM, NA, NC) el aislamiento es funcional y lo limita la propia bornera
+# (pads de 2,6 mm con paso de 5,08 mm => 2,48 mm), por eso se admite 2,4 mm.
+(rule "HV entre contactos del rele"
+	(constraint clearance (min 2.4mm))
+	(condition "A.NetClass == 'HV_220V' && B.NetClass == 'HV_220V'"))
+
+# --- Serigrafía (capacidades de JLCPCB) ----------------------------------
+(rule "Serigrafia: alto minimo de texto"
+	(layer "?.Silkscreen")
+	(constraint text_height (min 1mm)))
+
+(rule "Serigrafia: grosor minimo de texto"
+	(layer "?.Silkscreen")
+	(constraint text_thickness (min 0.15mm)))
