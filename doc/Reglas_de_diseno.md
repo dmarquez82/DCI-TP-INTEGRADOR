@@ -91,6 +91,37 @@ a unos **3 A** (ΔT = 10 °C). Para más corriente habría que ensancharlas o us
 No hay líneas de impedancia controlada: CAN trabaja a 1 Mbit/s o menos con pistas
 cortas, y CANH/CANL se rutearon como par diferencial.
 
+## 6. Verificación (ERC y DRC)
+
+Verificación del 29/11/2026, con las reglas de este documento.
+
+| Verificación | Resultado |
+|---|---|
+| ERC del esquemático | 0 errores |
+| Actualizar PCB desde esquemático (F8) | Sin cambios: esquemático y PCB sincronizados |
+| DRC: errores | 0 |
+| DRC: pads sin conectar | 0 |
+| DRC: errores de huella | 0 |
+
+### Advertencias corregidas
+
+En la primera corrida del DRC aparecieron 51 advertencias. Se corrigieron las que no
+dependían de una decisión de diseño:
+
+- Dos tramos de pista sueltos (CAN_TX y CAN_RX), restos del ruteo.
+- Referencia de C1 cortada por el recorte de la antena.
+- Referencias superpuestas (R11 sobre U1, C2 sobre R3, "Rev A" sobre el título) y
+  rótulo de TP4 tapado por la máscara.
+- Texto "EIE-FCEIA-UNR" en fuente TrueType con trazo menor a 0,15 mm: se pasó a la
+  fuente de KiCad con trazo de 0,2 mm.
+
+### Advertencias que quedan, y por qué
+
+| Advertencia | Cantidad | Motivo |
+|---|---|---|
+| La huella no coincide con la copia de la biblioteca | 37 | Los modelos 3D se copiaron al repositorio y cada huella apunta a `${KIPRJMOD}/3d/...` en lugar de la biblioteca instalada. Por eso ya no es idéntica a la de la biblioteca. Actualizarlas desde la biblioteca devolvería las rutas a la instalación de KiCad y se perdería la portabilidad. |
+| Serigrafía cortada por el borde (K1) | 1 | El contorno de serigrafía del relé cruza la ranura de aislación fresada junto al pin COM. El fabricante recorta esa serigrafía; no afecta la fabricación ni el armado. |
+
 ## Fuentes
 
 - JLCPCB — PCB Capabilities: https://jlcpcb.com/capabilities/pcb-capabilities
