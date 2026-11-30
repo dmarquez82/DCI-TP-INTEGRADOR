@@ -102,6 +102,7 @@ Verificación del 29/11/2026, con las reglas de este documento.
 | DRC: errores | 0 |
 | DRC: pads sin conectar | 0 |
 | DRC: errores de huella | 0 |
+| DRC: advertencias | 42, todas justificadas (ver abajo) |
 
 ### Advertencias corregidas
 
@@ -119,7 +120,7 @@ dependían de una decisión de diseño:
 
 | Advertencia | Cantidad | Motivo |
 |---|---|---|
-| La huella no coincide con la copia de la biblioteca | 37 | Los modelos 3D se copiaron al repositorio y cada huella apunta a `${KIPRJMOD}/3d/...` en lugar de la biblioteca instalada. Por eso ya no es idéntica a la de la biblioteca. Actualizarlas desde la biblioteca devolvería las rutas a la instalación de KiCad y se perdería la portabilidad. |
+| La huella no coincide con la copia de la biblioteca | 41 | Los modelos 3D se copiaron al repositorio y cada huella apunta a `${KIPRJMOD}/3d/...` en lugar de la biblioteca instalada. Por eso ya no es idéntica a la de la biblioteca. Actualizarlas desde la biblioteca devolvería las rutas a la instalación de KiCad y se perdería la portabilidad. |
 | Serigrafía cortada por el borde (K1) | 1 | El contorno de serigrafía del relé cruza la ranura de aislación fresada junto al pin COM. El fabricante recorta esa serigrafía; no afecta la fabricación ni el armado. |
 
 ## Fuentes
