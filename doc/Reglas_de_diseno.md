@@ -126,7 +126,7 @@ DRC repetido el 03/12/2026 con las reglas nuevas: **0 errores, 0 pads sin conect
 | DRC: errores | 0 |
 | DRC: pads sin conectar | 0 |
 | DRC: errores de huella | 0 |
-| DRC: advertencias | 44, todas justificadas (ver abajo) |
+| DRC: advertencias | 44, todas justificadas (ver abajo y el detalle en [Reporte_DRC.md](Reporte_DRC.md)) |
 
 ### Advertencias corregidas
 
