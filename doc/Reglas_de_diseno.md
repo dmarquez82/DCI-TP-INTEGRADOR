@@ -117,6 +117,8 @@ El DRC marcó 39 errores de separación. Se corrigieron reacomodando el ruteo:
 - Fuente: VIN junto a TP4 en 0,6 mm; +5V_REG alejada de U1 y unida a D2 por el polígono;
   +3V3 junto a C1 en 0,5 mm; tres vías de GND corridas 0,2 mm.
 
+DRC repetido el 03/12/2026 con las reglas nuevas: **0 errores**.
+
 | Verificación | Resultado |
 |---|---|
 | ERC del esquemático | 0 errores |
