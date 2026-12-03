@@ -21,3 +21,10 @@
 (rule "Serigrafia: grosor minimo de texto"
 	(layer "?.Silkscreen")
 	(constraint text_thickness (min 0.15mm)))
+
+# --- Par diferencial CAN ----------------------------------------------------
+# CANH/CANL se rutean juntos como par diferencial; la separación entre ambos
+# la fija el par (0,25 mm), no la clase Default.
+(rule "Par diferencial CAN"
+	(constraint clearance (min 0.2mm))
+	(condition "A.NetName == '/CAN_P' && B.NetName == '/CAN_N'"))
