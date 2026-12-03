@@ -105,7 +105,7 @@ cortas, y CANH/CANL se rutearon como par diferencial.
 
 ## 6. Verificación (ERC y DRC)
 
-Verificación del 29/11/2026, con las reglas de este documento.
+Verificación del 29/11/2026, repetida el 03/12/2026 con la clase Default en 0,4/0,35 mm.
 
 El 03/12/2026, tras la devolución del profesor, se subió la clase Default a 0,4/0,35 mm.
 El DRC marcó 39 errores de separación. Se corrigieron reacomodando el ruteo:
@@ -117,7 +117,7 @@ El DRC marcó 39 errores de separación. Se corrigieron reacomodando el ruteo:
 - Fuente: VIN junto a TP4 en 0,6 mm; +5V_REG alejada de U1 y unida a D2 por el polígono;
   +3V3 junto a C1 en 0,5 mm; tres vías de GND corridas 0,2 mm.
 
-DRC repetido el 03/12/2026 con las reglas nuevas: **0 errores**.
+DRC repetido el 03/12/2026 con las reglas nuevas: **0 errores, 0 pads sin conectar, 44 advertencias**.
 
 | Verificación | Resultado |
 |---|---|
@@ -126,7 +126,7 @@ DRC repetido el 03/12/2026 con las reglas nuevas: **0 errores**.
 | DRC: errores | 0 |
 | DRC: pads sin conectar | 0 |
 | DRC: errores de huella | 0 |
-| DRC: advertencias | 42, todas justificadas (ver abajo) |
+| DRC: advertencias | 44, todas justificadas (ver abajo) |
 
 ### Advertencias corregidas
 
@@ -146,6 +146,7 @@ dependían de una decisión de diseño:
 |---|---|---|
 | La huella no coincide con la copia de la biblioteca | 41 | Los modelos 3D se copiaron al repositorio y cada huella apunta a `${KIPRJMOD}/3d/...` en lugar de la biblioteca instalada. Por eso ya no es idéntica a la de la biblioteca. Actualizarlas desde la biblioteca devolvería las rutas a la instalación de KiCad y se perdería la portabilidad. |
 | Serigrafía cortada por el borde (K1) | 1 | El contorno de serigrafía del relé cruza la ranura de aislación fresada junto al pin COM. El fabricante recorta esa serigrafía; no afecta la fabricación ni el armado. |
+| Huella sin courtyard (logos G***) | 2 | Los dos logos son solo serigrafía y no tienen courtyard. La comprobación pasó de "ignorar" a "advertencia" para no perder el aviso en una huella real, así que los logos aparecen acá. No ocupan lugar en el armado. |
 
 ## Fuentes
 
