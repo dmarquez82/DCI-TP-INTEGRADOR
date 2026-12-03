@@ -28,3 +28,10 @@
 (rule "Par diferencial CAN"
 	(constraint clearance (min 0.2mm))
 	(condition "A.NetName == '/CAN_P' && B.NetName == '/CAN_N'"))
+
+# --- Pistas entre pines de los zócalos del DevKit ------------------------------
+# Paso 2,54 mm con pads de 1,7 mm: queda un canal de 0,84 mm. Una pista de 0,2 mm
+# centrada deja 0,32 mm a cada lado, por encima del mínimo de JLCPCB (0,127 mm).
+(rule "Pistas entre pines de los zocalos del DevKit"
+	(constraint clearance (min 0.3mm))
+	(condition "(A.Type == 'Track' && (B.memberOfFootprint('J5') || B.memberOfFootprint('J6') || B.memberOfFootprint('J7') || B.memberOfFootprint('J8'))) || (B.Type == 'Track' && (A.memberOfFootprint('J5') || A.memberOfFootprint('J6') || A.memberOfFootprint('J7') || A.memberOfFootprint('J8')))"))

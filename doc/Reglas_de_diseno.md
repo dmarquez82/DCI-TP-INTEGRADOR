@@ -51,9 +51,19 @@ de la placa: el DRC exigiría otros 0,5 mm de cobre a esa línea (1 mm en total 
 
 | Clase | Redes | Pista | Separación | Vía |
 |---|---|---|---|---|
-| Default | Señales | 0,2 mm | 0,2 mm | 0,6 / 0,3 mm |
-| Potencia | `+12V_IN`, `VIN`, `+5V`, `+5V_REG` | 0,8 mm | 0,2 mm | 0,8 / 0,4 mm |
+| Default | Señales | 0,4 mm | 0,35 mm | 0,6 / 0,3 mm |
+| Potencia | `+12V_IN`, `VIN`, `+5V`, `+5V_REG` | 0,8 mm | 0,35 mm | 0,8 / 0,4 mm |
 | HV_220V | `/REL_*` (COM, NA, NC del relé) | 1,5 mm | 3 mm | 0,8 / 0,4 mm |
+
+Los valores de JLCPCB de la sección 2 son límites de fabricación, no valores de diseño.
+Por eso la clase Default usa 0,4 mm de pista y 0,35 mm de separación, casi el triple del
+mínimo del fabricante. Las restricciones globales quedan en 0,2 mm solo como piso para las
+excepciones justificadas de la sección 4.
+
+El ancho de la clase es el valor con el que KiCad arranca cada pista nueva; no es un mínimo
+del DRC. Se rutearon más finas (0,2–0,25 mm) solo las señales que pasan entre pines de los
+zócalos del DevKit o entre pads de componentes SMD, donde 0,4 mm no entra. Todas llevan
+menos de 50 mA (sección 5).
 
 Pistas predefinidas: 0,2 / 0,25 / 0,4 / 0,5 / 0,8 / 1,5 mm.
 Vías predefinidas: 0,6/0,3 mm (default), 0,8/0,3 mm y 0,8/0,4 mm.
@@ -66,6 +76,8 @@ Vías predefinidas: 0,6/0,3 mm (default), 0,8/0,3 mm y 0,8/0,4 mm.
 | Entre contactos del relé (COM, NA, NC) | 2,4 mm | Aislamiento funcional dentro del mismo circuito de 220 V; lo limita la propia bornera (pads de 2,6 mm con paso de 5,08 mm) |
 | Alto mínimo de texto en serigrafía | 1,0 mm | Mínimo de JLCPCB para que el texto sea legible |
 | Grosor mínimo de texto en serigrafía | 0,15 mm | Mínimo de JLCPCB (6 mil) |
+| Entre CANH y CANL | 0,2 mm | Es un par diferencial: van juntos a 0,25 mm a propósito, para que el ruido les llegue igual a los dos |
+| Pista contra pines de los zócalos J5–J8 | 0,3 mm | Paso de 2,54 mm con pads de 1,7 mm: el canal es de 0,84 mm y una pista de 0,2 mm centrada deja 0,32 mm por lado. Pasan CAN_TX y CAN_RX; no hay otro camino sin vías extra |
 
 La separación real medida en la zona de 220 V es de 3,95 mm como mínimo.
 Además, el área **Zona_220V** impide el relleno de cobre alrededor del relé y de J3,
@@ -94,6 +106,16 @@ cortas, y CANH/CANL se rutearon como par diferencial.
 ## 6. Verificación (ERC y DRC)
 
 Verificación del 29/11/2026, con las reglas de este documento.
+
+El 03/12/2026, tras la devolución del profesor, se subió la clase Default a 0,4/0,35 mm.
+El DRC marcó 39 errores de separación. Se corrigieron reacomodando el ruteo:
+
+- Bus inferior (AN1, SW1, SW2, CAN_RX, CAN_TX): los tramos horizontales quedaron a 0,6 mm
+  entre ejes, y DATA (GPIO2) pasó a la cara inferior en ese tramo.
+- CAN_TX y CAN_RX: centrados en el canal entre pines de los zócalos.
+- Zona del relé y de los LED: +5V, el cátodo de D7 y LED2 corridos; vía de GND de Q1 alejada.
+- Fuente: VIN junto a TP4 en 0,6 mm; +5V_REG alejada de U1 y unida a D2 por el polígono;
+  +3V3 junto a C1 en 0,5 mm; tres vías de GND corridas 0,2 mm.
 
 | Verificación | Resultado |
 |---|---|
